@@ -1,0 +1,7 @@
+Builder brief (entry 2) — Text From Dad
+Slug: u-ikancesi-text-from-dad-3289d175
+
+One short text in a dad's voice, at most 160 characters, written by
+main.py to entry.txt in $MAKEFUN_OUTPUT_DIR. The comedy is restraint:
+he says he is not mad, then calmly books the grievance into every
+future Christmas. Title: "Every Christmas".
